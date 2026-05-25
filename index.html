@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ZalupaChes — компьютерный клуб в стиле Майами 80х. PC, PS5, VR, турниры, бар. Залетай в неоновую ночь." />
+  <meta name="theme-color" content="#ff2e93" />
+  <title>ZALUPACHES — Computer Club · Miami 1986</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Monoton&family=Audiowide&family=Press+Start+2P&family=Rubik:wght@400;600;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <!-- Фоновое синтвейв-небо + солнце + сетка -->
+  <div class="scene" aria-hidden="true">
+    <div class="stars"></div>
+    <div class="sun">
+      <span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span>
+    </div>
+    <div class="mountains"></div>
+    <div class="grid"></div>
+    <div class="palm palm--left" aria-hidden="true"></div>
+    <div class="palm palm--right" aria-hidden="true"></div>
+    <div class="scanlines"></div>
+    <div class="vignette"></div>
+  </div>
+
+  <header class="nav">
+    <a href="#top" class="brand">
+      <span class="brand__mark">Z/C</span>
+      <span class="brand__text">ZalupaChes</span>
+    </a>
+    <nav class="nav__links">
+      <a href="#about">Клуб</a>
+      <a href="#zones">Зоны</a>
+      <a href="#prices">Тарифы</a>
+      <a href="#tournaments">Турниры</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <a href="#booking" class="btn btn--ghost btn--sm">Бронь</a>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <p class="hero__kicker">EST. 1986 · MIAMI · OPEN 24/7</p>
+      <h1 class="hero__title">
+        <span class="hero__title-top">ZALUPA</span>
+        <span class="hero__title-bot">CHES</span>
+      </h1>
+      <p class="hero__tagline">Компьютерный клуб, где неон громче, чем твой тиммейт.</p>
+
+      <div class="hero__cta">
+        <a href="#booking" class="btn btn--primary">Забронировать ПК</a>
+        <a href="#prices" class="btn btn--ghost">Смотреть тарифы</a>
+      </div>
+
+      <ul class="hero__stats">
+        <li><b>48</b><span>RTX-станций</span></li>
+        <li><b>6</b><span>PS5 / VR-кейв</span></li>
+        <li><b>1986</b><span>каждую ночь</span></li>
+      </ul>
+
+      <a href="#about" class="hero__scroll" aria-label="Скролл вниз">↓</a>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section section--about">
+      <div class="section__head">
+        <span class="section__num">// 01</span>
+        <h2 class="section__title">Это не клуб. Это вайб.</h2>
+      </div>
+      <div class="about__grid">
+        <p class="about__lead">
+          <b>ZalupaChes</b> — компьютерный клуб, выдранный из&nbsp;1986 года и&nbsp;воткнутый в&nbsp;твой район.
+          Пальмы, кассетный закат, лиловый дым и&nbsp;72&nbsp;Гц-мониторы, на&nbsp;которых ты&nbsp;наконец-то увидишь, что
+          твой друг — снайпер только на&nbsp;словах.
+        </p>
+        <ul class="about__features">
+          <li><span>⚡</span> Гигабит на каждой станции, пинг как у дельфина</li>
+          <li><span>🕹</span> Топовая периферия: HyperX, Logitech, SteelSeries</li>
+          <li><span>🌴</span> Зал в стиле Miami Vice — нео&shy;новые вывески, кассеты, VHS</li>
+          <li><span>🥤</span> Бар с энергетиками, кофе и милкшейками а-ля 80е</li>
+          <li><span>🎧</span> Synthwave / vaporwave 24/7. Иногда — Phil Collins</li>
+          <li><span>🏆</span> Еженедельные турниры с призами и медалями</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ZONES -->
+    <section id="zones" class="section section--zones">
+      <div class="section__head">
+        <span class="section__num">// 02</span>
+        <h2 class="section__title">Игровые зоны</h2>
+      </div>
+      <div class="zones">
+        <article class="zone">
+          <div class="zone__icon">🖥</div>
+          <h3>PC Battle Hall</h3>
+          <p>48 станций RTX 4070/4080, мониторы 240&nbsp;Гц. CS2, Valorant, Dota 2, Apex, RDR2.</p>
+          <span class="zone__tag">от 150&nbsp;₽/час</span>
+        </article>
+        <article class="zone zone--vip">
+          <div class="zone__icon">👑</div>
+          <h3>VIP Lounge</h3>
+          <p>Изолированная комната на 6&nbsp;человек, кожаные кресла, своя акустика, фридринк.</p>
+          <span class="zone__tag">от 1&nbsp;800&nbsp;₽/час</span>
+        </article>
+        <article class="zone">
+          <div class="zone__icon">🎮</div>
+          <h3>PS5 / Xbox</h3>
+          <p>FIFA, Tekken 8, Mortal Kombat, GTA. Большой экран, два геймпада, попкорн.</p>
+          <span class="zone__tag">от 250&nbsp;₽/час</span>
+        </article>
+        <article class="zone">
+          <div class="zone__icon">🕶</div>
+          <h3>VR Cave</h3>
+          <p>Meta Quest 3, Beat Saber, Half-Life: Alyx. Свободные 20&nbsp;м² без углов.</p>
+          <span class="zone__tag">от 500&nbsp;₽/час</span>
+        </article>
+        <article class="zone">
+          <div class="zone__icon">🍹</div>
+          <h3>Neon Bar</h3>
+          <p>Энергетики, кофе, милкшейки, бургеры. Все, чтобы не вставать из кресла.</p>
+          <span class="zone__tag">меню от&nbsp;90&nbsp;₽</span>
+        </article>
+        <article class="zone">
+          <div class="zone__icon">📺</div>
+          <h3>Retro Corner</h3>
+          <p>Dendy, Sega, NES, аркадные автоматы. Mortal Kombat 2 на оригинальном железе.</p>
+          <span class="zone__tag">бесплатно для гостей</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- PRICES -->
+    <section id="prices" class="section section--prices">
+      <div class="section__head">
+        <span class="section__num">// 03</span>
+        <h2 class="section__title">Тарифы</h2>
+      </div>
+      <div class="prices">
+        <article class="price">
+          <header class="price__head">
+            <h3>Cruise</h3>
+            <p>Просто катнуть вечерком</p>
+          </header>
+          <div class="price__value"><b>150</b><span>₽ / час</span></div>
+          <ul class="price__list">
+            <li>Standard-станция</li>
+            <li>Доступ к Steam-аккаунту</li>
+            <li>1 энергетик в подарок</li>
+          </ul>
+          <a href="#booking" class="btn btn--ghost btn--block">Выбрать</a>
+        </article>
+
+        <article class="price price--hot">
+          <span class="price__badge">★ Хит ночи</span>
+          <header class="price__head">
+            <h3>Miami Nights</h3>
+            <p>5 часов в самой густой ночи</p>
+          </header>
+          <div class="price__value"><b>600</b><span>₽ / 5 ч</span></div>
+          <ul class="price__list">
+            <li>RTX-станция, 240&nbsp;Гц</li>
+            <li>HyperX-наушники, мышь Logitech</li>
+            <li>Кофе или милкшейк</li>
+            <li>20% скидка на бар</li>
+          </ul>
+          <a href="#booking" class="btn btn--primary btn--block">Хочу</a>
+        </article>
+
+        <article class="price">
+          <header class="price__head">
+            <h3>Vice Squad</h3>
+            <p>Ночь 22:00 → 08:00</p>
+          </header>
+          <div class="price__value"><b>900</b><span>₽ / ночь</span></div>
+          <ul class="price__list">
+            <li>Безлимит ПК</li>
+            <li>2 энергетика + кофе</li>
+            <li>Своё место всю ночь</li>
+            <li>Бесплатный душ утром (без шуток)</li>
+          </ul>
+          <a href="#booking" class="btn btn--ghost btn--block">Зарулить</a>
+        </article>
+
+        <article class="price">
+          <header class="price__head">
+            <h3>Crew Booking</h3>
+            <p>Команда от 5 человек</p>
+          </header>
+          <div class="price__value"><b>−25%</b><span>каждому</span></div>
+          <ul class="price__list">
+            <li>Соседние станции в ряд</li>
+            <li>Голосовая комната</li>
+            <li>Личный администратор</li>
+          </ul>
+          <a href="#booking" class="btn btn--ghost btn--block">Собрать тиму</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- TOURNAMENTS -->
+    <section id="tournaments" class="section section--tour">
+      <div class="section__head">
+        <span class="section__num">// 04</span>
+        <h2 class="section__title">Турниры</h2>
+      </div>
+
+      <div class="tour">
+        <article class="tour__card">
+          <span class="tour__date">ПТ · 22:00</span>
+          <h3>CS2 — Night Heat</h3>
+          <p>5×5, double-elimination. Призовой фонд&nbsp;— 30&nbsp;000&nbsp;₽.</p>
+          <div class="tour__meta">
+            <span>buy-in 500&nbsp;₽</span>
+            <a href="#booking" class="btn btn--sm btn--ghost">Регистрация</a>
+          </div>
+        </article>
+
+        <article class="tour__card">
+          <span class="tour__date">СБ · 19:00</span>
+          <h3>Dota 2 — Vice Cup</h3>
+          <p>5×5, single-elimination, BO3. Призы от спонсоров.</p>
+          <div class="tour__meta">
+            <span>buy-in 400&nbsp;₽</span>
+            <a href="#booking" class="btn btn--sm btn--ghost">Регистрация</a>
+          </div>
+        </article>
+
+        <article class="tour__card">
+          <span class="tour__date">ВС · 16:00</span>
+          <h3>Tekken 8 — Knockout</h3>
+          <p>1×1, BO5 в&nbsp;финале. Победитель забирает 10&nbsp;000&nbsp;₽.</p>
+          <div class="tour__meta">
+            <span>buy-in 300&nbsp;₽</span>
+            <a href="#booking" class="btn btn--sm btn--ghost">Регистрация</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- BOOKING / CONTACTS -->
+    <section id="contacts" class="section section--contacts">
+      <div class="section__head">
+        <span class="section__num">// 05</span>
+        <h2 class="section__title">Контакты и бронь</h2>
+      </div>
+
+      <div class="contacts">
+        <div class="contacts__info">
+          <p class="contacts__line"><b>Адрес:</b> ул. Океанская, 22, 1 этаж, неоновая вывеска</p>
+          <p class="contacts__line"><b>Телефон:</b> <a href="tel:+78001986">+7 (800) 19-86-198</a></p>
+          <p class="contacts__line"><b>Telegram:</b> <a href="https://t.me/zalupaches" target="_blank" rel="noreferrer">@zalupaches</a></p>
+          <p class="contacts__line"><b>Часы:</b> 24/7 (мы тоже не спим)</p>
+
+          <div class="contacts__socials">
+            <a href="#" class="social" aria-label="Telegram">TG</a>
+            <a href="#" class="social" aria-label="VK">VK</a>
+            <a href="#" class="social" aria-label="Discord">DC</a>
+            <a href="#" class="social" aria-label="Twitch">TW</a>
+          </div>
+        </div>
+
+        <form id="booking" class="form" novalidate>
+          <h3 class="form__title">Забронировать место</h3>
+
+          <label class="field">
+            <span>Имя / ник</span>
+            <input type="text" name="name" required placeholder="Tony Vice" />
+          </label>
+
+          <label class="field">
+            <span>Телефон</span>
+            <input type="tel" name="phone" required placeholder="+7 ___ ___ __ __" />
+          </label>
+
+          <div class="field-row">
+            <label class="field">
+              <span>Дата</span>
+              <input type="date" name="date" required />
+            </label>
+            <label class="field">
+              <span>Время</span>
+              <input type="time" name="time" required />
+            </label>
+          </div>
+
+          <label class="field">
+            <span>Зона</span>
+            <select name="zone">
+              <option>PC Battle Hall</option>
+              <option>VIP Lounge</option>
+              <option>PS5 / Xbox</option>
+              <option>VR Cave</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span>Комментарий</span>
+            <textarea name="comment" rows="3" placeholder="Сколько человек, что играем, особые пожелания"></textarea>
+          </label>
+
+          <button type="submit" class="btn btn--primary btn--block">Залететь в ночь</button>
+          <p class="form__hint" id="formHint" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="foot__row">
+      <span>© 1986—2026 ZalupaChes Computer Club</span>
+      <span>Made with neon &amp; VHS</span>
+    </div>
+    <div class="foot__marquee" aria-hidden="true">
+      <div class="foot__track">
+        <span>★ MIAMI NIGHTS</span><span>★ RTX 4080</span><span>★ 240 Hz</span><span>★ SYNTHWAVE</span>
+        <span>★ OPEN 24/7</span><span>★ CS2 · DOTA 2 · TEKKEN 8</span><span>★ NEON BAR</span>
+        <span>★ MIAMI NIGHTS</span><span>★ RTX 4080</span><span>★ 240 Hz</span><span>★ SYNTHWAVE</span>
+        <span>★ OPEN 24/7</span><span>★ CS2 · DOTA 2 · TEKKEN 8</span><span>★ NEON BAR</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
